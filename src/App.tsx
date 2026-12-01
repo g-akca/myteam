@@ -10,6 +10,7 @@ import Menu from "./components/Menu";
 function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const openMenu = () => setIsMenuOpen(true);
+  const closeMenu = () => setIsMenuOpen(false);
 
   return (
     <div className="text-base leading-base text-white min-h-screen bg-teal-800 flex flex-col">
@@ -27,7 +28,11 @@ function App() {
       <Footer />
 
       {isMenuOpen && (
-        <Menu />
+        <>
+          <div className="z-30 fixed inset-0 bg-neutral-950 opacity-50" onClick={closeMenu} />
+
+          <Menu />
+        </>
       )}
     </div>
   )
