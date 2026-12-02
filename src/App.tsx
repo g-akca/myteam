@@ -31,7 +31,7 @@ function App() {
         <>
           <div className="z-30 fixed inset-0 bg-neutral-950 opacity-50" onClick={closeMenu} />
 
-          <Menu />
+          <Menu closeMenu={closeMenu} />
         </>
       )}
     </div>
