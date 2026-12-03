@@ -14,7 +14,12 @@ function App() {
 
   return (
     <div className="text-base leading-base text-white min-h-screen bg-teal-800 flex flex-col">
-      <div className="flex flex-col gap-20 px-6 pt-12 pb-50 bg-bottom bg-no-repeat bg-[url('/public/assets/bg-pattern-home-2.svg')]">
+      <div 
+        className="
+          flex flex-col gap-20 px-6 pt-12 pb-50 bg-bottom bg-no-repeat bg-[url('/public/assets/bg-pattern-home-2.svg')] 
+          tablet:gap-28.75 tablet:px-10 tablet:pt-16.25 tablet:pb-55
+        "
+      >
         <Header openMenu={openMenu} />
         <HeroSection />
       </div>
@@ -29,7 +34,7 @@ function App() {
 
       {isMenuOpen && (
         <>
-          <div className="z-30 fixed inset-0 bg-neutral-950 opacity-50" onClick={closeMenu} />
+          <div className="z-30 fixed inset-0 bg-neutral-950 opacity-50 tablet:hidden" onClick={closeMenu} />
 
           <Menu closeMenu={closeMenu} />
         </>
