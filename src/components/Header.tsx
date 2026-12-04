@@ -8,10 +8,26 @@ type HeaderProps = {
 function Header({ openMenu }: HeaderProps) {
   return (
     <header className="flex justify-between items-center">
-      <img src={logoImg} alt="" className="h-8" />
+      <nav className="flex tablet:gap-12">
+        <img src={logoImg} alt="" className="h-8" />
 
-      <button onClick={openMenu} aria-label="Open menu">
+        <ul className="hidden tablet:flex gap-10 items-center lowercase text-[18px] leading-[155%] font-semibold">
+          <li>
+            <a href="#">Home</a>
+          </li>
+
+          <li>
+            <a href="#">About</a>
+          </li>
+        </ul>
+      </nav>
+
+      <button onClick={openMenu} aria-label="Open menu" className="tablet:hidden">
         <img src={menuIcon} alt="" className="h-5" />
+      </button>
+
+      <button className="hidden tablet:block lowercase text-[18px] leading-[155%] font-semibold border-2 border-white rounded-full px-8 py-2">
+        Contact us
       </button>
     </header>
   )
