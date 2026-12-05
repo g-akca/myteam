@@ -1,7 +1,7 @@
 function HeroSection() {
   return (
-    <section className="flex flex-col gap-4 items-center text-center">
-      <h1 className="font-bold text-[40px] leading-[100%]">
+    <section className="flex flex-col gap-4 items-center text-center self-center tablet:gap-6 tablet:max-w-143.25">
+      <h1 className="font-bold text-[40px] leading-[100%] tablet:text-[64px] tablet:leading-[115%]">
         Find the<br/> best <span className="text-rose-500">talent</span>
       </h1>
 
