@@ -31,26 +31,29 @@ function FeaturesSection() {
   return (
     <section 
       className="
-        bg-teal-900 px-6 pt-14.75 pb-10.5 flex flex-col gap-14 
+        bg-teal-900 px-6 pt-14.75 pb-10.5 flex justify-center
         bg-[url('/assets/bg-pattern-home-3.svg')] bg-no-repeat bg-position-[right_-100px_top]
+        tablet:px-24.5 tablet:pt-25 tablet:pb-25.5
       "
     >
-      <div className="flex flex-col gap-8 max-w-60">
-        <div 
-          aria-hidden="true" 
-          className="bg-rose-500 self-stretch h-1 max-w-12.5" 
-        />
-
-        <h2 className="text-[32px] leading-[100%] font-bold">Build & manage distributed teams like no one else.</h2>
-      </div>
-
-      <div className="flex flex-col gap-12">
-        {features.map(feat => (
-          <FeatureItem
-            key={feat.title}
-            {...feat}
+      <div className="flex flex-col gap-14 max-w-143.25 tablet:gap-15">
+        <div className="flex flex-col gap-8 max-w-60 tablet:max-w-111.25">
+          <div 
+            aria-hidden="true" 
+            className="bg-rose-500 self-stretch h-1 max-w-12.5" 
           />
-        ))}
+
+          <h2 className="text-[32px] leading-[100%] font-bold">Build & manage distributed teams like no one else.</h2>
+        </div>
+
+        <div className="flex flex-col gap-12 tablet:gap-6">
+          {features.map(feat => (
+            <FeatureItem
+              key={feat.title}
+              {...feat}
+            />
+          ))}
+        </div>
       </div>
     </section>
   )
