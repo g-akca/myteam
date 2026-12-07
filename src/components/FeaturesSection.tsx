@@ -36,7 +36,7 @@ function FeaturesSection() {
         tablet:px-24.5 tablet:pt-25 tablet:pb-25.5
       "
     >
-      <div className="flex flex-col gap-14 max-w-143.25 tablet:gap-15">
+      <div className="flex flex-col gap-14 max-w-142 tablet:gap-15">
         <div className="flex flex-col gap-8 max-w-60 tablet:max-w-111.25">
           <div 
             aria-hidden="true" 
