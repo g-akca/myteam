@@ -9,7 +9,7 @@ function Header({ openMenu }: HeaderProps) {
   return (
     <header className="flex justify-between items-center">
       <nav className="flex tablet:gap-12">
-        <img src={logoImg} alt="" className="h-8" />
+        <img src={logoImg} alt="" className="h-8 tablet:h-10" />
 
         <ul className="hidden tablet:flex gap-10 items-center lowercase text-[18px] leading-[155%] font-semibold">
           <li>
