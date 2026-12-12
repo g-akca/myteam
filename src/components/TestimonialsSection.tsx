@@ -35,13 +35,10 @@ function TestimonialsSection() {
   return (
     <section 
       className="
-        bg-teal-850 px-6 pt-35 pb-38 flex justify-center tablet:px-24.5 tablet:pt-24.75 tablet:pb-24.5
+        bg-teal-850 px-6 pt-35 pb-38 flex justify-center bg-no-repeat
+        bg-[url('/assets/bg-pattern-home-4-about-3.svg'),url('/assets/bg-pattern-home-5.svg')]
+        bg-position-[left_top,right_bottom] tablet:px-24.5 tablet:pt-24.75 tablet:pb-24.5
       "
-      style={{
-        backgroundImage: "url('/assets/bg-pattern-home-4-about-3.svg'), url('/assets/bg-pattern-home-5.svg')",
-        backgroundPosition: "left top, right bottom",
-        backgroundRepeat: "no-repeat, no-repeat",
-      }}
     >
       <div className="flex flex-col gap-12 items-center text-center max-w-142">
         <h2 className="text-[32px] leading-[100%] font-bold max-w-115">
