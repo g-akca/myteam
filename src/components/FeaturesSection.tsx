@@ -31,28 +31,34 @@ function FeaturesSection() {
   return (
     <section 
       className="
-        bg-teal-900 px-6 pt-14.75 pb-10.5 flex justify-center
-        bg-[url('/assets/bg-pattern-home-3.svg')] bg-no-repeat bg-position-[right_-100px_top]
+        bg-teal-900 px-6 pt-14.75 pb-10.5 flex justify-center bg-no-repeat
+        bg-[url('/assets/bg-pattern-home-3.svg')] bg-position-[right_-100px_top]
         tablet:px-24.5 tablet:pt-25 tablet:pb-25.5
       "
     >
-      <div className="flex flex-col gap-14 max-w-142 tablet:gap-15">
-        <div className="flex flex-col gap-8 max-w-60 tablet:max-w-111.25">
-          <div 
-            aria-hidden="true" 
-            className="bg-rose-500 self-stretch h-1 max-w-12.5" 
-          />
+      <div 
+        className="
+          grow flex flex-col gap-8 max-w-142 desktop:gap-14 desktop:max-w-277.5 
+        "
+      >
+        <div 
+          aria-hidden="true" 
+          className="bg-rose-500 self-stretch h-1 max-w-12.5" 
+        />
+        
+        <div className="flex flex-col gap-14 tablet:gap-15 desktop:grid desktop:grid-cols-[445px_541px] desktop:justify-between">
+          <h2 className="text-[32px] leading-[100%] font-bold max-w-60 tablet:max-w-111.25 desktop:max-w-none desktop:text-[48px]">
+            Build & manage distributed teams like no one else.
+          </h2>
 
-          <h2 className="text-[32px] leading-[100%] font-bold">Build & manage distributed teams like no one else.</h2>
-        </div>
-
-        <div className="flex flex-col gap-12 tablet:gap-6">
-          {features.map(feat => (
-            <FeatureItem
-              key={feat.title}
-              {...feat}
-            />
-          ))}
+          <div className="flex flex-col gap-12 tablet:gap-6">
+            {features.map(feat => (
+              <FeatureItem
+                key={feat.title}
+                {...feat}
+              />
+            ))}
+          </div>
         </div>
       </div>
     </section>
