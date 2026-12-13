@@ -1,13 +1,11 @@
-import { useState } from "react";
 import Menu from "./components/Menu";
 import Home from "./pages/Home";
 import Footer from "./components/Footer";
 import { Route, Routes } from "react-router";
+import { useMenu } from "./context/useMenu";
 
 function App() {
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const openMenu = () => setIsMenuOpen(true);
-  const closeMenu = () => setIsMenuOpen(false);
+  const { isMenuOpen, closeMenu } = useMenu();
 
   return (
     <div className="text-base leading-base text-white min-h-screen bg-teal-800 flex flex-col">

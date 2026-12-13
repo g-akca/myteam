@@ -3,8 +3,11 @@ import FeaturesSection from "../components/FeaturesSection";
 import Header from "../components/Header";
 import HeroSection from "../components/HeroSection";
 import TestimonialsSection from "../components/TestimonialsSection";
+import { useMenu } from "../context/useMenu";
 
 function Home() {
+  const { openMenu } = useMenu();
+
   return (
     <div className="flex flex-col">
       <div 
