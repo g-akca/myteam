@@ -33,14 +33,11 @@ function FeaturesSection() {
       className="
         bg-teal-900 px-6 pt-14.75 pb-10.5 flex justify-center bg-no-repeat
         bg-[url('/assets/bg-pattern-home-3.svg')] bg-position-[right_-100px_top]
-        tablet:px-24.5 tablet:pt-25 tablet:pb-25.5
+        tablet:px-24.5 tablet:pt-25 tablet:pb-25.5 desktop:bg-position-[right_-100px_bottom]
+        desktop:min-h-171 desktop:items-center
       "
     >
-      <div 
-        className="
-          grow flex flex-col gap-8 max-w-142 desktop:gap-14 desktop:max-w-277.5 
-        "
-      >
+      <div className="grow flex flex-col gap-8 max-w-142 desktop:gap-14 desktop:max-w-277.5">
         <div 
           aria-hidden="true" 
           className="bg-rose-500 self-stretch h-1 max-w-12.5" 
