@@ -38,14 +38,15 @@ function TestimonialsSection() {
         bg-teal-850 px-6 pt-35 pb-38 flex justify-center bg-no-repeat
         bg-[url('/assets/bg-pattern-home-4-about-3.svg'),url('/assets/bg-pattern-home-5.svg')]
         bg-position-[left_top,right_bottom] tablet:px-24.5 tablet:pt-24.75 tablet:pb-24.5
+        desktop:min-h-186.25 desktop:items-center
       "
     >
-      <div className="flex flex-col gap-12 items-center text-center max-w-142">
-        <h2 className="text-[32px] leading-[100%] font-bold max-w-115">
+      <div className="flex flex-col gap-12 items-center text-center max-w-142 desktop:gap-14 desktop:max-w-277.5">
+        <h2 className="text-[32px] leading-[100%] font-bold max-w-115 desktop:max-w-233 desktop:text-[48px]">
           Delivering real results for top companies. Some of our <span className="text-cyan-100">success stories.</span>
         </h2>
 
-        <div className="flex flex-col gap-12">
+        <div className="flex flex-col gap-12 desktop:grid desktop:grid-cols-3 desktop:gap-7.5">
           {testimonials.map(tes => (
             <TestimonialItem
               key={tes.name}
