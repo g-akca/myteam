@@ -9,7 +9,7 @@ function Home() {
   const { openMenu } = useMenu();
 
   return (
-    <div className="flex flex-col">
+    <>
       <div 
         className="
           flex justify-center px-6 pt-12 pb-50 bg-bottom bg-no-repeat bg-[url('/public/assets/bg-pattern-home-2.svg')] 
@@ -30,7 +30,7 @@ function Home() {
       </main>
       
       <CTASection />
-    </div>
+    </>
   )
 }
 

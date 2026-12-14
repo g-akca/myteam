@@ -3,6 +3,7 @@ import Home from "./pages/Home";
 import Footer from "./components/Footer";
 import { Route, Routes } from "react-router";
 import { useMenu } from "./context/useMenu";
+import About from "./pages/About";
 
 function App() {
   const { isMenuOpen, closeMenu } = useMenu();
@@ -11,6 +12,8 @@ function App() {
     <div className="text-base leading-base text-white min-h-screen bg-teal-800 flex flex-col">
       <Routes>
         <Route index element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/*" element={<Home />} />
       </Routes>
 
       <Footer />
