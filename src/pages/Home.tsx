@@ -3,11 +3,8 @@ import FeaturesSection from "../components/FeaturesSection";
 import Header from "../components/Header";
 import HeroSection from "../components/HeroSection";
 import TestimonialsSection from "../components/TestimonialsSection";
-import { useMenu } from "../context/useMenu";
 
 function Home() {
-  const { openMenu } = useMenu();
-
   return (
     <>
       <div 
@@ -19,7 +16,7 @@ function Home() {
         "
       >
         <div className="grow max-w-277.5 flex flex-col gap-20 tablet:gap-28.75 desktop:gap-33.25">
-          <Header openMenu={openMenu} />
+          <Header />
           <HeroSection />
         </div>
       </div>

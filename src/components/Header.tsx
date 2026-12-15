@@ -1,11 +1,10 @@
 import logoImg from "/assets/logo.svg";
 import menuIcon from "/assets/icon-hamburger.svg";
+import { useMenu } from "../context/useMenu";
 
-type HeaderProps = {
-  openMenu: () => void;
-};
+function Header() {
+  const { openMenu } = useMenu();
 
-function Header({ openMenu }: HeaderProps) {
   return (
     <header className="flex justify-between items-center gap-3">
       <nav className="flex tablet:gap-12 desktop:gap-20">
