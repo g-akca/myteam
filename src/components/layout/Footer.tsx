@@ -1,5 +1,5 @@
 import logo from "/assets/logo.svg";
-import SocialMediaIcons from "./SocialMediaIcons";
+import SocialMediaIcons from "../shared/SocialMediaIcons";
 
 function Footer() {
   return (

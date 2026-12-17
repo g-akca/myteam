@@ -1,8 +1,8 @@
-import CTASection from "../components/CTASection";
+import CTASection from "../components/shared/CTASection";
 import FeaturesSection from "../components/FeaturesSection";
 import Header from "../components/Header";
-import HeroSection from "../components/HeroSection";
-import TestimonialsSection from "../components/TestimonialsSection";
+import HeroSection from "../components/home/HeroSection";
+import TestimonialsSection from "../components/home/TestimonialsSection";
 
 function Home() {
   return (

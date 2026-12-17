@@ -1,6 +1,6 @@
-import Menu from "./components/Menu";
+import Menu from "./components/layout/Menu";
 import Home from "./pages/Home";
-import Footer from "./components/Footer";
+import Footer from "./components/layout/Footer";
 import { Route, Routes } from "react-router";
 import { useMenu } from "./context/useMenu";
 import About from "./pages/About";

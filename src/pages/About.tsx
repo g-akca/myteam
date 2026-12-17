@@ -1,8 +1,7 @@
-import ClientsSection from "../components/ClientsSection";
-import CTASection from "../components/CTASection";
-import DirectorsSection from "../components/DirectorsSection";
-import Header from "../components/Header";
-import HeroSection from "../components/HeroSection";
+import ClientsSection from "../components/about/ClientsSection";
+import CTASection from "../components/shared/CTASection";
+import DirectorsSection from "../components/about/DirectorsSection";
+import Header from "../components/layout/Header";
 
 function About() {
   return (
