@@ -1,6 +1,6 @@
 import CTASection from "../components/shared/CTASection";
-import FeaturesSection from "../components/FeaturesSection";
-import Header from "../components/Header";
+import FeaturesSection from "../components/home/FeaturesSection";
+import Header from "../components/layout/Header";
 import HeroSection from "../components/home/HeroSection";
 import TestimonialsSection from "../components/home/TestimonialsSection";
 

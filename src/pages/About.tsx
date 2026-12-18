@@ -2,6 +2,7 @@ import ClientsSection from "../components/about/ClientsSection";
 import CTASection from "../components/shared/CTASection";
 import DirectorsSection from "../components/about/DirectorsSection";
 import Header from "../components/layout/Header";
+import HeroSection from "../components/about/HeroSection";
 
 function About() {
   return (

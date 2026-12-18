@@ -1,6 +1,6 @@
 import logoImg from "/assets/logo.svg";
 import menuIcon from "/assets/icon-hamburger.svg";
-import { useMenu } from "../context/useMenu";
+import { useMenu } from "../../context/useMenu";
 
 function Header() {
   const { openMenu } = useMenu();
