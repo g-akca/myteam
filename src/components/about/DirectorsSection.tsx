@@ -1,7 +1,66 @@
+import DirectorItem from "./DirectorItem";
+
+type DirectorItem = {
+  name: string;
+  title: string;
+  quote: string;
+};
+
+const directors: DirectorItem[] = [
+  {
+    name: "Nikita Marks",
+    title: "Founder & CEO",
+    quote: "Empowered teams create truly amazing products. Set the north star and let them follow it.",
+  },
+  {
+    name: "Cristian Duncan",
+    title: "Co-founder & COO",
+    quote: "Empowered teams create truly amazing products. Set the north star and let them follow it.",
+  },
+  {
+    name: "Cruz Hamer",
+    title: "Co-founder & CTO",
+    quote: "Empowered teams create truly amazing products. Set the north star and let them follow it.",
+  },
+  {
+    name: "Drake Heaton",
+    title: "Business Development Lead",
+    quote: "Empowered teams create truly amazing products. Set the north star and let them follow it.",
+  },
+  {
+    name: "Griffin Wise",
+    title: "Lead Marketing",
+    quote: "Empowered teams create truly amazing products. Set the north star and let them follow it.",
+  },
+  {
+    name: "Aden Allan",
+    title: "Lead Marketing",
+    quote: "Empowered teams create truly amazing products. Set the north star and let them follow it.",
+  },
+];
+
 function DirectorsSection() {
   return (
-    <>
-    </>
+    <section 
+      className="
+        flex justify-center px-6 py-22 bg-teal-850 bg-no-repeat 
+        bg-[url('/assets/bg-pattern-about-2-contact-1.svg'),url('/assets/bg-pattern-home-4-about-3.svg')] 
+        bg-position-[top_-100px_left_-100px,bottom_right]
+      "
+    >
+      <div className="grow flex flex-col gap-12 text-center max-w-277.5">
+        <h2 className="font-bold text-[32px] leading-[100%]">Meet the directors</h2>
+
+        <div className="flex flex-col gap-6">
+          {directors.map(dir => (
+            <DirectorItem
+              key={dir.name}
+              {...dir}
+            />
+          ))}
+        </div>
+      </div>
+    </section>
   )
 }
 
