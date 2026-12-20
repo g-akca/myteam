@@ -1,9 +1,16 @@
 import DirectorItem from "./DirectorItem";
+import nikitaAvatar from "/assets/avatar-nikita.jpg";
+import cristianAvatar from "/assets/avatar-christian.jpg";
+import cruzAvatar from "/assets/avatar-cruz.jpg";
+import drakeAvatar from "/assets/avatar-drake.jpg";
+import griffinAvatar from "/assets/avatar-griffin.jpg";
+import adenAvatar from "/assets/avatar-aden.jpg";
 
 type DirectorItem = {
   name: string;
   title: string;
   quote: string;
+  avatar: string;
 };
 
 const directors: DirectorItem[] = [
@@ -11,31 +18,37 @@ const directors: DirectorItem[] = [
     name: "Nikita Marks",
     title: "Founder & CEO",
     quote: "Empowered teams create truly amazing products. Set the north star and let them follow it.",
+    avatar: nikitaAvatar,
   },
   {
     name: "Cristian Duncan",
     title: "Co-founder & COO",
     quote: "Empowered teams create truly amazing products. Set the north star and let them follow it.",
+    avatar: cristianAvatar,
   },
   {
     name: "Cruz Hamer",
     title: "Co-founder & CTO",
     quote: "Empowered teams create truly amazing products. Set the north star and let them follow it.",
+    avatar: cruzAvatar,
   },
   {
     name: "Drake Heaton",
     title: "Business Development Lead",
     quote: "Empowered teams create truly amazing products. Set the north star and let them follow it.",
+    avatar: drakeAvatar,
   },
   {
     name: "Griffin Wise",
     title: "Lead Marketing",
     quote: "Empowered teams create truly amazing products. Set the north star and let them follow it.",
+    avatar: griffinAvatar,
   },
   {
     name: "Aden Allan",
     title: "Lead Marketing",
     quote: "Empowered teams create truly amazing products. Set the north star and let them follow it.",
+    avatar: adenAvatar,
   },
 ];
 
