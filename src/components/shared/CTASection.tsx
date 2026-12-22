@@ -1,3 +1,5 @@
+import { NavLink } from "react-router";
+
 function CTASection() {
   return (
     <section 
@@ -9,7 +11,12 @@ function CTASection() {
       <div className="flex flex-col items-center gap-6 text-center tablet:flex-row tablet:gap-21 desktop:grow desktop:justify-between desktop:max-w-229.25">
         <h2 className="text-[32px] leading-[100%] font-bold desktop:text-[48px]">Ready to get started?</h2>
 
-        <button className="px-8 py-1.5 border-2 border-teal-900 rounded-full lowercase text-[18px] leading-[155%] font-semibold">Contact us</button>
+        <NavLink 
+          to="/contact" 
+          className="px-8 py-1.5 border-2 border-teal-900 rounded-full lowercase text-[18px] leading-[155%] font-semibold"
+        >
+          Contact us
+        </NavLink>
       </div>
     </section>
   )

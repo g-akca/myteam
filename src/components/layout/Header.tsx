@@ -1,6 +1,7 @@
 import logoImg from "/assets/logo.svg";
 import menuIcon from "/assets/icon-hamburger.svg";
 import { useMenu } from "../../context/useMenu";
+import { NavLink } from "react-router";
 
 function Header() {
   const { openMenu } = useMenu();
@@ -12,11 +13,11 @@ function Header() {
 
         <ul className="hidden tablet:flex gap-10 items-center lowercase text-[18px] leading-[155%] font-semibold">
           <li>
-            <a href="#">Home</a>
+            <NavLink to="/">Home</NavLink>
           </li>
 
           <li>
-            <a href="#">About</a>
+            <NavLink to="/about">About</NavLink>
           </li>
         </ul>
       </nav>

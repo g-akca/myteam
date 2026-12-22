@@ -1,5 +1,6 @@
 import logo from "/assets/logo.svg";
 import SocialMediaIcons from "../shared/SocialMediaIcons";
+import { NavLink } from "react-router";
 
 function Footer() {
   return (
@@ -20,9 +21,9 @@ function Footer() {
 
           <div className="contents tablet:flex tablet:flex-col tablet:gap-7.5">
             <div className="flex gap-6 items-center lowercase desktop:gap-10 desktop:text-[18px] desktop:leading-[155%]">
-              <a href="">Home</a>
+              <NavLink to="/">Home</NavLink>
 
-              <a href="">About</a>
+              <NavLink to="/about">About</NavLink>
             </div>
 
             <SocialMediaIcons extraClasses="hidden tablet:grid desktop:hidden" />

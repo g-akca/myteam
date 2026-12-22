@@ -1,3 +1,4 @@
+import { NavLink } from "react-router";
 import closeIcon from "/assets/icon-close.svg";
 
 type MenuProps = {
@@ -19,11 +20,11 @@ function Menu({ closeMenu }: MenuProps) {
       <nav className="flex flex-col gap-8 lowercase text-[18px] leading-[155%] font-semibold">
         <ul className="flex flex-col gap-6">
           <li>
-            <a href="#">Home</a>
+            <NavLink to="/">Home</NavLink>
           </li>
 
           <li>
-            <a href="#">About</a>
+            <NavLink to="/about">About</NavLink>
           </li>
         </ul>
 
