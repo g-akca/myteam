@@ -2,10 +2,11 @@ function HeroSection() {
   return (
     <section 
       className="
-        flex flex-col gap-4 items-center text-center
+        w-full flex flex-col gap-4 items-center text-center max-w-114.25 self-center
+        tablet:gap-6
       "
     >
-      <h1 className="font-bold text-[40px] leading-[100%]">
+      <h1 className="font-bold text-[40px] leading-[100%] tablet:text-[64px] tablet:leading-[115%]">
         About
       </h1>
 
