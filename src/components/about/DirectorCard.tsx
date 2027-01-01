@@ -1,11 +1,11 @@
-type DirectorItemProps = {
+type DirectorCardProps = {
   name: string;
   title: string;
   quote: string;
   avatar: string;
 };
 
-function DirectorItem({ name, title, quote, avatar }: DirectorItemProps) {
+function DirectorCard({ name, title, quote, avatar }: DirectorCardProps) {
   return (
     <div className="flex flex-col">
       <div className="bg-teal-900 px-3.25 pt-8 pb-13.75 flex flex-col items-center gap-4">
@@ -24,4 +24,4 @@ function DirectorItem({ name, title, quote, avatar }: DirectorItemProps) {
   )
 }
 
-export default DirectorItem;
+export default DirectorCard;

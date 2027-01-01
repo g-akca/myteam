@@ -1,4 +1,4 @@
-import DirectorItem from "./DirectorItem";
+import DirectorCard from "./DirectorCard";
 import nikitaAvatar from "/assets/avatar-nikita.jpg";
 import cristianAvatar from "/assets/avatar-christian.jpg";
 import cruzAvatar from "/assets/avatar-cruz.jpg";
@@ -67,7 +67,7 @@ function DirectorsSection() {
 
         <div className="flex flex-col gap-6 tablet:grid tablet:grid-cols-[repeat(auto-fit,minmax(300px,1fr))] tablet:gap-[48px_10px]">
           {directors.map(dir => (
-            <DirectorItem
+            <DirectorCard
               key={dir.name}
               {...dir}
             />
