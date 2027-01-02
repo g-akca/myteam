@@ -65,7 +65,12 @@ function DirectorsSection() {
       <div className="grow flex flex-col gap-12 text-center max-w-277.5">
         <h2 className="font-bold text-[32px] leading-[100%]">Meet the directors</h2>
 
-        <div className="flex flex-col gap-6 tablet:grid tablet:grid-cols-[repeat(auto-fit,minmax(300px,1fr))] tablet:gap-[48px_10px]">
+        <div 
+          className="
+            flex flex-col gap-6 tablet:grid tablet:grid-cols-[repeat(auto-fit,minmax(281px,1fr))] 
+            tablet:gap-[48px_10px]
+          "
+        >
           {directors.map(dir => (
             <DirectorCard
               key={dir.name}
